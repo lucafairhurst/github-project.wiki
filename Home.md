@@ -29,7 +29,7 @@ size and shape of canvas and sprites
 
  
 
-Update the sprite behaviour to be pseudo code with conditions and vars 
+Update the sprite behaviour to be pseudo code with conditions and variables 
 
  
 
